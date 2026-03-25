@@ -1,4 +1,5 @@
 # Gradle Lab
+<img width="262" height="192" alt="image" src="https://github.com/user-attachments/assets/b9ec6e6b-0e61-43d3-ab99-c7bb31ed3323" />
 
 ## 5 Questions about Gradle
 1. What is the directory structure?
