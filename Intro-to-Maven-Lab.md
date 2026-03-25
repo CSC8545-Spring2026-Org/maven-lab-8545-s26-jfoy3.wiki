@@ -43,6 +43,7 @@ d. Console output:
 4. I cannot run Maven clean, but I assume it will clear the target folder.
 
 5. 
+
 a. It compiled 1 source file SampleTest.java to target\test-classes. 
 
 location: \target\test-classes\edu\studio\sample\SampleTest.class
@@ -56,5 +57,18 @@ d. plugins: resources, compiler, surefire
 6. 
 a. The final output of the package phase is Building jar with plugins jar and assembly.
 b. jar and assembly
-c. 
+c. I had to use the command line to open the jar and it printed out 'Hello Maven' which makes sense because that is all the main java file did.
+
+<img width="467" height="118" alt="image" src="https://github.com/user-attachments/assets/84e4a4a7-7d2c-461d-9eb1-dcdce523f29b" />
+
+
+7.
+
+b. Output of a) it printed out Hello Maven
+
+<img width="280" height="137" alt="image" src="https://github.com/user-attachments/assets/fcccf39e-3b9c-4e16-a0ae-dfd96029ca66" />
+
+8. 
+
+
 
