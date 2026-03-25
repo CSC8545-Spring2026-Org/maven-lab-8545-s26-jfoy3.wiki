@@ -1,4 +1,5 @@
-# Part 1
+# Intro to Maven Lab
+## Part 1
 
 
 14. I see the src/main/java as well as the src/test/java as we talked about in class. In src/main/java I see edu.studio.sample and ConsoleApp.java inside that with a "Hello Maven" print statement. In src/test/java I see edu.studio.sample and SampleTest.java. I see the pom.xml file and the Maven Dependencies Library. 
@@ -56,6 +57,10 @@ d. plugins: resources, compiler, surefire
 a. The final output of the package phase is Building jar with plugins jar and assembly.
 b. jar and assembly
 c. 
+
+
+
+# Advanced Maven Lab
 
 
 
