@@ -1,4 +1,6 @@
 # Intro to Maven Lab
+<img width="340" height="86" alt="image" src="https://github.com/user-attachments/assets/dac569e1-e637-48aa-a99a-62af9a88b8ed" />
+
 ## Part 1
 
 
