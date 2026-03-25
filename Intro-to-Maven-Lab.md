@@ -7,7 +7,7 @@
 
 15. The key sections that I see the pom.xml are groupId, artifactId, version, properties, build which has plugins, and dependencies. Looks very similar to a html file which makes sense since xml is a markup language.
 
-# Part 2
+## Part 2
 
 2. After running Maven clean I kept getting a Build Failure, Ms. O and I tried to troubleshoot it but kept getting Build Failure.
 
