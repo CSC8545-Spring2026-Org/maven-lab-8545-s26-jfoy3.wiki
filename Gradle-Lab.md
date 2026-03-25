@@ -17,6 +17,7 @@ Maven
 * Structured and Opinionated - Convention over Configuration
 * Slower builds
 * Strict lifecycle phases like compile, test, package, etc
+* Easier for beginners because uses XML Markup Language
 
 ***
 
@@ -25,3 +26,4 @@ Gradle
 * More flexible and customizable
 * Faster builds using incremental builds and caching
 * No strict lifecycle and can customize tasks
+* Not as easy for beginners because uses DSL
