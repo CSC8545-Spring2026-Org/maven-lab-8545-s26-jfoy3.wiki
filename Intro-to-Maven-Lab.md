@@ -59,7 +59,7 @@
 > <img width="280" height="137" alt="image" src="https://github.com/user-attachments/assets/fcccf39e-3b9c-4e16-a0ae-dfd96029ca66" />
 
 
-**8. **I learned how to import an existing Maven project into Eclipse and how easy it is to navigate through its directory structure because they are all the same. I learned that running clean will clean out the output in the target folder, compile will compile all the source code, test will run the unit tests, package will package source code into an artifact and verify will check that artifact validity. Also that which ever task you say you get every step above it. I learned how to run the application outside Eclipse using the jar file it created. What I did not learn is why my build would fail if I tried to run clean!
+**8. ** I learned how to import an existing Maven project into Eclipse and how easy it is to navigate through its directory structure because they are all the same. I learned that running clean will clean out the output in the target folder, compile will compile all the source code, test will run the unit tests, package will package source code into an artifact and verify will check that artifact validity. Also that which ever task you say you get every step above it. I learned how to run the application outside Eclipse using the jar file it created. What I did not learn is why my build would fail if I tried to run clean!
 
 
 
