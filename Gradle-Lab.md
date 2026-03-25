@@ -9,7 +9,7 @@
 
 ## Link to repository: https://github.com/jfoy3/gradle-tutorial-8545-s26-jfoy3
 
-I thought the tutorial was very easy to follow and implement as I read along. I liked how it showed exactly what the output should look like for each command so I knew if I was on track as I went along. My one issue with it was that it was geared towards Mac and Linux users so I had to look up the commands for Windows on the side. I was confused on how to install Gradle at first, I think it gave a lot of options so I ended up just doing my own google search to find out the steps to install it. Once I had it installed the tutorial was very easy to follow. I do wish there were more hands-on opportunities in the tutorial but I expect that would be in the Intermediate Tutorial. 
+I thought the tutorial was very easy to follow and implement as I read along. I liked how it showed exactly what the output should look like for each command so I knew if I was on track. My one issue with it was that it was geared towards Mac and Linux users so I had to look up the commands for Windows on the side. I was confused on how to install Gradle at first, I think it gave too many options at the start, so I ended up just doing my own google search to find out the steps to install it. Once I had it installed the tutorial was very easy to follow. I do wish there were more hands-on opportunities in the tutorial but I expect that would be in the Intermediate Tutorial. 
 
 ## Summarize Maven vs Gradle
 Maven
