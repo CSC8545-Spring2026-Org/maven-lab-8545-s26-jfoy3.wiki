@@ -2,5 +2,6 @@
 
 3. Verify that the build is working: 
 
-<img width="1049" height="766" alt="Screenshot 2026-04-07 185729" src="https://github.com/user-attachments/assets/5bd9fd1e-fe3b-4225-883a-4c6ae2cb318f" />
+<img width="1890" height="917" alt="image" src="https://github.com/user-attachments/assets/ad30c457-cd09-426e-ab0a-b4ee674541d8" />
+
 
