@@ -9,5 +9,10 @@ I don't know why it is so squished?
 
 <img width="1479" height="833" alt="image" src="https://github.com/user-attachments/assets/9e4694b0-b1f5-4c90-89ce-d8ed75d8ef1e" />
 
+Build's running:
+
+## Choice Board
+Add a Workflow Status Badge to your Maven repo:
+
 
 
