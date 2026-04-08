@@ -18,6 +18,7 @@
 
 ## Choice Board
 Add a Workflow Status Badge to your Maven repo:
+* located inside the README, clickable status bars that take you directly to the workflow
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/b6009c72-a4f1-4381-b6b3-01979f3ac672" />
 
